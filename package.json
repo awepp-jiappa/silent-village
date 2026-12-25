@@ -1,0 +1,29 @@
+{
+  "name": "silent-village",
+  "version": "0.1.0",
+  "private": true,
+  "description": "말 없는 마을 — AI 여행 답변에 나오지 않은 시군구 픽셀 지도",
+  "scripts": {
+    "dev": "next dev --port 3045",
+    "build": "next build",
+    "start": "next start --port 3045",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "collect": "node tools/collect-genrank.mjs",
+    "collect:test": "node tools/collect-genrank.mjs --test",
+    "qa:capture": "node qa/verify-screens.mjs"
+  },
+  "dependencies": {
+    "galmuri": "^2.40.3",
+    "next": "15.5.31",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
