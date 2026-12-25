@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.tsbuildinfo
+qa/*.png
+qa/**/*.png
+collector-output/
+__pycache__/
+*.pyc
+*.pyo
+.vercel
+npm-debug.log*
