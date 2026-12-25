@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "national_sigungu_grid",
+  "title": "전국 229개 시군구 픽셀 타일 카토그램",
+  "source": "자체 제작 타일 지도(실제 경계 아님)",
+  "asOf": "2026-12-23",
+  "isRealCoordinate": false,
+  "dimensions": {
+    "cols": 16,
+    "rows": 23
+  },
+  "coordinateNote": "시·도 권역과 남북·동서 방향을 반영해 16×23 격자에 배치한 시각화용 타일 카토그램입니다. 실제 행정 경계·GPS 좌표가 아니며, 시·도 칩을 누르면 해당 시·도의 큰 타일로 확대해 탐색할 수 있습니다.",
+  "unconfirmedAdminRegions": [
+    {
+      "name": "전남광주통합특별시 (2026년 7월 시행 행정구역 개편)",
+      "status": "확인 안 됨",
+      "reason": "GenRank GET /regions 응답 내 반영 여부 false 확인; 본 명단은 기존 229개 시군구 체계를 유지합니다."
+    },
+    {
+      "name": "인천광역시 제물포구·영종구·검단구 (2026년 7월 시행)",
+      "status": "확인 안 됨",
+      "reason": "GenRank GET /regions 응답 내 반영 여부 false 확인; 본 명단은 기존 인천 10개 시군구 체계를 유지합니다."
+    },
+    {
+      "name": "실제 GIS 행정 경계 기반 픽셀 좌표",
+      "status": "확인 안 됨",
+      "reason": "현재는 16×23 권역 배치 카토그램을 사용하며, 실좌표 경계 매핑은 후속 검토 항목입니다."
+    }
+  ],
+  "slotLabels": []
+}

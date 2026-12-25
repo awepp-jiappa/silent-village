@@ -1,0 +1,497 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataMode": "sample",
+  "isSample": true,
+  "displayBadge": "예시 데이터",
+  "isStale": false,
+  "attribution": "출처: GenRank.com",
+  "disclaimer": "예시 데이터입니다. 실제 GenRank 측정 결과가 아니며, AI 언급 횟수와 순위는 여행지의 품질·인기·판매 순위가 아닙니다.",
+  "generatedAt": "2026-12-23T09:00:00+09:00",
+  "methodologyVersion": null,
+  "collectionStrategy": "sample",
+  "period": {
+    "fromWeekStart": "2026-12-13",
+    "toWeekStart": "2026-12-13",
+    "displayRange": "2026.12.13~2026.12.19",
+    "weeksCount": 1
+  },
+  "models": [
+    {
+      "modelId": "sample/model-a",
+      "name": "예시 AI A",
+      "weight": null,
+      "collection": "sample"
+    },
+    {
+      "modelId": "sample/model-b",
+      "name": "예시 AI B",
+      "weight": null,
+      "collection": "sample"
+    },
+    {
+      "modelId": "sample/model-c",
+      "name": "예시 AI C",
+      "weight": null,
+      "collection": "sample"
+    },
+    {
+      "modelId": "sample/model-d",
+      "name": "예시 AI D",
+      "weight": null,
+      "collection": "sample"
+    },
+    {
+      "modelId": "sample/model-e",
+      "name": "예시 AI E",
+      "weight": null,
+      "collection": "sample"
+    },
+    {
+      "modelId": "sample/model-f",
+      "name": "예시 AI F",
+      "weight": null,
+      "collection": "sample"
+    }
+  ],
+  "coverage": {
+    "totalSigungu": 6,
+    "askedQuestionsTotal": 120,
+    "validAnswersTotal": 702,
+    "totalExpectedAnswers": 720,
+    "countsByStatus": {
+      "silent": 2,
+      "landmark_only": 0,
+      "low": 1,
+      "active": 1,
+      "no_question": 1,
+      "insufficient_data": 1
+    },
+    "minValidQuestions": 20,
+    "lowMaxMentions": 5
+  },
+  "tiles": [
+    {
+      "slug": "sample-sangol",
+      "nameKo": "예시산골군",
+      "shortLabel": "산골",
+      "sidoCode": "SAMPLE-GW",
+      "sidoName": "예시강원",
+      "adminType": "gun",
+      "grid": { "col": 2, "row": 0 },
+      "status": "silent",
+      "mentionCount": 0,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": null,
+      "genrankPublished": false,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"]
+    },
+    {
+      "slug": "sample-solbaram",
+      "nameKo": "예시솔바람시",
+      "shortLabel": "솔바",
+      "sidoCode": "SAMPLE-GW",
+      "sidoName": "예시강원",
+      "adminType": "si",
+      "grid": { "col": 3, "row": 0 },
+      "status": "low",
+      "mentionCount": 2,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": "sample-gw-solbaram",
+      "genrankPublished": true,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"]
+    },
+    {
+      "slug": "sample-gangbyeon",
+      "nameKo": "예시강변구",
+      "shortLabel": "강변",
+      "sidoCode": "SAMPLE-SU",
+      "sidoName": "예시서울",
+      "adminType": "gu",
+      "grid": { "col": 1, "row": 1 },
+      "status": "active",
+      "mentionCount": 18,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": "sample-su-gangbyeon",
+      "genrankPublished": true,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"]
+    },
+    {
+      "slug": "sample-deulnyeok",
+      "nameKo": "예시들녘군",
+      "shortLabel": "들녘",
+      "sidoCode": "SAMPLE-GN",
+      "sidoName": "예시경남",
+      "adminType": "gun",
+      "grid": { "col": 2, "row": 2 },
+      "status": "silent",
+      "mentionCount": 0,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"]
+    },
+    {
+      "slug": "sample-pureunseom",
+      "nameKo": "예시푸른섬군",
+      "shortLabel": "푸른",
+      "sidoCode": "SAMPLE-JN",
+      "sidoName": "예시전남광주",
+      "adminType": "gun",
+      "grid": { "col": 0, "row": 3 },
+      "status": "no_question",
+      "mentionCount": null,
+      "askedQuestionsCount": 0,
+      "validAnswersCount": 0,
+      "expectedAnswersCount": 0,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "NO_QUESTION_SCOPE"]
+    },
+    {
+      "slug": "sample-angae",
+      "nameKo": "예시안개군",
+      "shortLabel": "안개",
+      "sidoCode": "SAMPLE-GB",
+      "sidoName": "예시경북",
+      "adminType": "gun",
+      "grid": { "col": 3, "row": 2 },
+      "status": "insufficient_data",
+      "mentionCount": null,
+      "askedQuestionsCount": 12,
+      "validAnswersCount": 18,
+      "expectedAnswersCount": 72,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "LOW_VALID_ANSWERS", "HOMONYM_CHECK_PENDING"]
+    }
+  ],
+  "detailsBySlug": {
+    "sample-sangol": {
+      "slug": "sample-sangol",
+      "nameKo": "예시산골군",
+      "shortLabel": "산골",
+      "sidoCode": "SAMPLE-GW",
+      "sidoName": "예시강원",
+      "adminType": "gun",
+      "grid": { "col": 2, "row": 0 },
+      "status": "silent",
+      "mentionCount": 0,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": null,
+      "genrankPublished": false,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"],
+      "headlineSummary": "[예시 데이터] 조사한 AI 여행 질문 120개(2026.12.13~2026.12.19, 예시 AI 6종)에서 아직 한 번도 언급되지 않았습니다.",
+      "modelBreakdown": [
+        { "modelId": "sample/model-a", "modelName": "예시 AI A", "mentionCount": 0, "validAnswersCount": 118, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-b", "modelName": "예시 AI B", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-c", "modelName": "예시 AI C", "mentionCount": 0, "validAnswersCount": 116, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-d", "modelName": "예시 AI D", "mentionCount": 0, "validAnswersCount": 119, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-e", "modelName": "예시 AI E", "mentionCount": 0, "validAnswersCount": 115, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-f", "modelName": "예시 AI F", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 }
+      ],
+      "sampledQuestions": [
+        {
+          "slug": "sample-q-weekend-quiet",
+          "text": "[예시] 국내에서 조용하게 다녀올 주말 여행지 추천해 줘",
+          "scope": "sample",
+          "weekStart": "2026-12-13",
+          "mentionedModelsCount": 0,
+          "validModelsCount": 6,
+          "sourceUrl": null
+        },
+        {
+          "slug": "sample-q-winter-drive",
+          "text": "[예시] 겨울 1박 2일 국내 소도시 드라이브 코스 알려 줘",
+          "scope": "sample",
+          "weekStart": "2026-12-13",
+          "mentionedModelsCount": 0,
+          "validModelsCount": 6,
+          "sourceUrl": null
+        }
+      ],
+      "weekendCourse": {
+        "courseId": "course-sample-sangol-1",
+        "title": "[예시] 산골 숲길과 오일장 한 바퀴",
+        "durationLabel": "1박 2일",
+        "source": "sample",
+        "sourceLabel": "예시 코스",
+        "summary": "화면 배치 확인용 가상 주말 코스입니다. 실제 장소·영업 여부는 실데이터 단계에서 교체합니다.",
+        "stops": [
+          {
+            "order": 1,
+            "dayLabel": "1일차 오전",
+            "timeHint": "10:30",
+            "title": "예시 숲길 입구 산책로",
+            "stayMinutes": 90,
+            "note": "완만한 둘레길 구간 예시 설명",
+            "externalMapQuery": null
+          },
+          {
+            "order": 2,
+            "dayLabel": "1일차 점심",
+            "timeHint": "12:30",
+            "title": "예시 읍내 장터 거리",
+            "stayMinutes": 80,
+            "note": "지역 먹거리 골목 체류 시간 예시",
+            "externalMapQuery": null
+          },
+          {
+            "order": 3,
+            "dayLabel": "1일차 오후",
+            "timeHint": "15:00",
+            "title": "예시 전망대 & 작은 박물관",
+            "stayMinutes": 90,
+            "note": "해 질 녘 사진 포인트 예시",
+            "externalMapQuery": null
+          },
+          {
+            "order": 4,
+            "dayLabel": "2일차 오전",
+            "timeHint": "09:30",
+            "title": "예시 계곡 데크길 후 귀가",
+            "stayMinutes": 70,
+            "note": "가볍게 마무리하는 귀가 전 코스 예시",
+            "externalMapQuery": null
+          }
+        ],
+        "verificationNotice": "예시 코스입니다. 실제 여행 시 운영시간·휴관일·교통편을 공식 누리집과 지도 앱에서 반드시 확인하세요."
+      },
+      "neighborSlugs": ["sample-solbaram", "sample-deulnyeok"],
+      "caveats": [
+        "화면 개발 확인용 예시 데이터이며 실제 GenRank 측정 수치가 아닙니다.",
+        "AI 언급 횟수와 순위는 여행지의 품질·인기·판매 순위가 아닙니다."
+      ]
+    },
+    "sample-solbaram": {
+      "slug": "sample-solbaram",
+      "nameKo": "예시솔바람시",
+      "shortLabel": "솔바",
+      "sidoCode": "SAMPLE-GW",
+      "sidoName": "예시강원",
+      "adminType": "si",
+      "grid": { "col": 3, "row": 0 },
+      "status": "low",
+      "mentionCount": 2,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": "sample-gw-solbaram",
+      "genrankPublished": true,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"],
+      "headlineSummary": "[예시 데이터] 조사한 AI 여행 질문 120개(2026.12.13~2026.12.19, 예시 AI 6종)의 유효 답변 702건 중 2회 언급되었습니다.",
+      "modelBreakdown": [
+        { "modelId": "sample/model-a", "modelName": "예시 AI A", "mentionCount": 1, "validAnswersCount": 118, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-b", "modelName": "예시 AI B", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-c", "modelName": "예시 AI C", "mentionCount": 1, "validAnswersCount": 116, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-d", "modelName": "예시 AI D", "mentionCount": 0, "validAnswersCount": 119, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-e", "modelName": "예시 AI E", "mentionCount": 0, "validAnswersCount": 115, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-f", "modelName": "예시 AI F", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 }
+      ],
+      "sampledQuestions": [
+        {
+          "slug": "sample-q-pine-walk",
+          "text": "[예시] 소나무 숲이 있는 당일치기 국내 여행지",
+          "scope": "sample",
+          "weekStart": "2026-12-13",
+          "mentionedModelsCount": 2,
+          "validModelsCount": 6,
+          "sourceUrl": null
+        }
+      ],
+      "weekendCourse": {
+        "courseId": "course-sample-solbaram-1",
+        "title": "[예시] 솔바람 해안 산책 당일 코스",
+        "durationLabel": "당일",
+        "source": "sample",
+        "sourceLabel": "예시 코스",
+        "summary": "가끔 언급(low) 상태 화면 확인용 당일 코스 예시입니다.",
+        "stops": [
+          { "order": 1, "dayLabel": "오전", "timeHint": "10:00", "title": "예시 솔밭 길", "stayMinutes": 60, "note": "산책 예시", "externalMapQuery": null },
+          { "order": 2, "dayLabel": "점심", "timeHint": "12:00", "title": "예시 항구 골목", "stayMinutes": 80, "note": "식사 예시", "externalMapQuery": null },
+          { "order": 3, "dayLabel": "오후", "timeHint": "14:30", "title": "예시 등대 공원", "stayMinutes": 90, "note": "조망 예시", "externalMapQuery": null }
+        ],
+        "verificationNotice": "예시 코스입니다. 방문 전 운영시간·휴관일·교통편을 공식 누리집과 지도 앱에서 확인하세요."
+      },
+      "neighborSlugs": ["sample-sangol", "sample-gangbyeon"],
+      "caveats": [
+        "화면 개발 확인용 예시 데이터이며 실제 GenRank 측정 수치가 아닙니다.",
+        "low/active 구간 기준 값은 실데이터 분포 확인 후 확정합니다."
+      ]
+    },
+    "sample-gangbyeon": {
+      "slug": "sample-gangbyeon",
+      "nameKo": "예시강변구",
+      "shortLabel": "강변",
+      "sidoCode": "SAMPLE-SU",
+      "sidoName": "예시서울",
+      "adminType": "gu",
+      "grid": { "col": 1, "row": 1 },
+      "status": "active",
+      "mentionCount": 18,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": "sample-su-gangbyeon",
+      "genrankPublished": true,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"],
+      "headlineSummary": "[예시 데이터] 조사한 AI 여행 질문 120개(2026.12.13~2026.12.19, 예시 AI 6종)의 유효 답변 702건 중 18회 언급되었습니다.",
+      "modelBreakdown": [
+        { "modelId": "sample/model-a", "modelName": "예시 AI A", "mentionCount": 4, "validAnswersCount": 118, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-b", "modelName": "예시 AI B", "mentionCount": 3, "validAnswersCount": 117, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-c", "modelName": "예시 AI C", "mentionCount": 3, "validAnswersCount": 116, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-d", "modelName": "예시 AI D", "mentionCount": 3, "validAnswersCount": 119, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-e", "modelName": "예시 AI E", "mentionCount": 2, "validAnswersCount": 115, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-f", "modelName": "예시 AI F", "mentionCount": 3, "validAnswersCount": 117, "expectedAnswersCount": 120 }
+      ],
+      "sampledQuestions": [
+        {
+          "slug": "sample-q-city-weekend",
+          "text": "[예시] 지하철로 가기 좋은 주말 나들이 코스",
+          "scope": "sample",
+          "weekStart": "2026-12-13",
+          "mentionedModelsCount": 6,
+          "validModelsCount": 6,
+          "sourceUrl": null
+        }
+      ],
+      "weekendCourse": {
+        "courseId": "course-sample-gangbyeon-1",
+        "title": "[예시] 강변 문화공간 산책 코스",
+        "durationLabel": "당일",
+        "source": "sample",
+        "sourceLabel": "예시 코스",
+        "summary": "자주 언급(active) 상태 비교 확인용 예시 코스입니다.",
+        "stops": [
+          { "order": 1, "dayLabel": "오전", "timeHint": "11:00", "title": "예시 강변 공원", "stayMinutes": 60, "note": "도보 코스 예시", "externalMapQuery": null },
+          { "order": 2, "dayLabel": "오후", "timeHint": "13:30", "title": "예시 전시관", "stayMinutes": 90, "note": "실내 전시 예시", "externalMapQuery": null },
+          { "order": 3, "dayLabel": "저녁", "timeHint": "17:00", "title": "예시 야경 산책로", "stayMinutes": 60, "note": "일몰 시간 예시", "externalMapQuery": null }
+        ],
+        "verificationNotice": "예시 코스입니다. 방문 전 운영시간·휴관일·교통편을 공식 누리집과 지도 앱에서 확인하세요."
+      },
+      "neighborSlugs": ["sample-solbaram", "sample-sangol"],
+      "caveats": [
+        "화면 개발 확인용 예시 데이터이며 실제 GenRank 측정 수치가 아닙니다.",
+        "자주 언급됨이 품질이나 만족도 1위를 뜻하지 않습니다."
+      ]
+    },
+    "sample-deulnyeok": {
+      "slug": "sample-deulnyeok",
+      "nameKo": "예시들녘군",
+      "shortLabel": "들녘",
+      "sidoCode": "SAMPLE-GN",
+      "sidoName": "예시경남",
+      "adminType": "gun",
+      "grid": { "col": 2, "row": 2 },
+      "status": "silent",
+      "mentionCount": 0,
+      "askedQuestionsCount": 120,
+      "validAnswersCount": 702,
+      "expectedAnswersCount": 720,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "NOT_QUALITY_RANK"],
+      "headlineSummary": "[예시 데이터] 조사한 AI 여행 질문 120개(2026.12.13~2026.12.19, 예시 AI 6종)에서 아직 한 번도 언급되지 않았습니다.",
+      "modelBreakdown": [
+        { "modelId": "sample/model-a", "modelName": "예시 AI A", "mentionCount": 0, "validAnswersCount": 118, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-b", "modelName": "예시 AI B", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-c", "modelName": "예시 AI C", "mentionCount": 0, "validAnswersCount": 116, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-d", "modelName": "예시 AI D", "mentionCount": 0, "validAnswersCount": 119, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-e", "modelName": "예시 AI E", "mentionCount": 0, "validAnswersCount": 115, "expectedAnswersCount": 120 },
+        { "modelId": "sample/model-f", "modelName": "예시 AI F", "mentionCount": 0, "validAnswersCount": 117, "expectedAnswersCount": 120 }
+      ],
+      "sampledQuestions": [],
+      "weekendCourse": null,
+      "neighborSlugs": ["sample-sangol", "sample-angae"],
+      "caveats": [
+        "화면 개발 확인용 예시 데이터입니다(주말 코스 null 빈 상태 검증 겸용).",
+        "AI 언급 횟수와 순위는 여행지의 품질·인기·판매 순위가 아닙니다."
+      ]
+    },
+    "sample-pureunseom": {
+      "slug": "sample-pureunseom",
+      "nameKo": "예시푸른섬군",
+      "shortLabel": "푸른",
+      "sidoCode": "SAMPLE-JN",
+      "sidoName": "예시전남광주",
+      "adminType": "gun",
+      "grid": { "col": 0, "row": 3 },
+      "status": "no_question",
+      "mentionCount": null,
+      "askedQuestionsCount": 0,
+      "validAnswersCount": 0,
+      "expectedAnswersCount": 0,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "NO_QUESTION_SCOPE"],
+      "headlineSummary": "[예시 데이터] 현재 집계 범위(2026.12.13~2026.12.19)에 이 지역을 대상으로 한 질문이 없어 집계하지 않았습니다.",
+      "modelBreakdown": [],
+      "sampledQuestions": [],
+      "weekendCourse": null,
+      "neighborSlugs": ["sample-deulnyeok"],
+      "caveats": [
+        "조사 질문 없음 상태는 '0회 언급'과 다르며, silent 합계에 포함하지 않습니다.",
+        "화면 개발 확인용 예시 데이터입니다."
+      ]
+    },
+    "sample-angae": {
+      "slug": "sample-angae",
+      "nameKo": "예시안개군",
+      "shortLabel": "안개",
+      "sidoCode": "SAMPLE-GB",
+      "sidoName": "예시경북",
+      "adminType": "gun",
+      "grid": { "col": 3, "row": 2 },
+      "status": "insufficient_data",
+      "mentionCount": null,
+      "askedQuestionsCount": 12,
+      "validAnswersCount": 18,
+      "expectedAnswersCount": 72,
+      "genrankRegionSlug": null,
+      "genrankPublished": null,
+      "caveatCodes": ["SAMPLE_DATA", "LOW_VALID_ANSWERS", "HOMONYM_CHECK_PENDING"],
+      "headlineSummary": "[예시 데이터] 조사 질문 12개·유효 답변 18/72건으로 응답이 부족해 판정을 보류했습니다.",
+      "modelBreakdown": [],
+      "sampledQuestions": [],
+      "weekendCourse": null,
+      "neighborSlugs": ["sample-deulnyeok"],
+      "caveats": [
+        "유효 응답 부족 또는 동명이지역 분리 미완료 시 '0회 언급'으로 단정하지 않고 보류 처리합니다.",
+        "화면 개발 확인용 예시 데이터입니다."
+      ]
+    }
+  },
+  "explanation": {
+    "sources": [
+      {
+        "name": "GenRank.com API v2 (문서 v2.13.1 확인, 실데이터 키 대기)",
+        "url": "https://www.genrank.com/api/v2/docs.md",
+        "licenseNote": "출처: GenRank.com 표기 필수, 약관 3조 준수(전체 인덱스 재제공 금지)",
+        "updatedCycle": "한국어 지수 주간(일요일 00:00 KST 시작 주)"
+      }
+    ],
+    "adminReorgNotice": "예시 데이터에서는 가상 시군구 6곳만 포함합니다. 실데이터 전환 시 2026년 7월 시행 행정구역 개편(전남광주통합특별시, 인천 제물포구·영종구·검단구)과 GenRank /regions 체계 차이를 확인 후 명시합니다.",
+    "limitations": [
+      "현재 JSON은 화면 제작 확인용 가상 예시 데이터입니다.",
+      "실데이터 전환 후에도 '한 번도 안 나옴'은 조사한 질문 수·기간·AI 모델 범위 내 결과일 뿐 영구적인 무관심을 뜻하지 않습니다.",
+      "AI 답변은 시점·계절·프롬프트에 따라 크게 달라질 수 있습니다."
+    ],
+    "aiUsageDisclosure": [
+      {
+        "tool": "제출 직전 실제 사용 내역 확정",
+        "scope": "기획·코드·테스트·문서 보조 범위 기재 예정",
+        "humanReview": "데이터 정합성·표현 규칙·배포 전수 확인 예정"
+      }
+    ],
+    "correctionContact": "제출 전 제보 이메일/저장소 이슈 주소 확정 예정 (GenRank 원천 데이터 문의: hello@genrank.com)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "sample_virtual_grid",
+  "title": "예시 가상 시군구 4×4 격자",
+  "source": "src/data/sample-dataset.example.json",
+  "asOf": "2026-12-23",
+  "isRealCoordinate": false,
+  "dimensions": {
+    "cols": 4,
+    "rows": 4
+  },
+  "coordinateNote": "화면 배치와 상호작용 검증용 가상 4×4 격자 좌표입니다. 실제 행정구역 경계·지리 좌표·전국 시군구 총수가 아닙니다.",
+  "unconfirmedAdminRegions": [
+    {
+      "name": "전남광주통합특별시 (2026년 7월 시행 행정구역 개편)",
+      "status": "확인 안 됨",
+      "reason": "GenRank GET /regions 응답 내 반영 여부와 최종 행정표준코드 대조 전입니다."
+    },
+    {
+      "name": "인천광역시 제물포구·영종구·검단구 (2026년 7월 시행)",
+      "status": "확인 안 됨",
+      "reason": "GenRank GET /regions 응답 내 반영 여부와 최종 픽셀 타일 배치 확정 전입니다."
+    },
+    {
+      "name": "전국 시군구 기준 목록·개수 및 실제 픽셀 좌표 파일",
+      "status": "확인 안 됨",
+      "reason": "기초자치단체 기준(227곳 등) vs 제주 행정시·일반구 포함 범위와 실좌표 파일을 Phase 3에서 확정합니다."
+    }
+  ],
+  "slotLabels": [
+    { "col": 0, "row": 0, "hint": "북서(예시 빈칸)" },
+    { "col": 1, "row": 0, "hint": "중북(예시 빈칸)" },
+    { "col": 0, "row": 1, "hint": "서해(예시 빈칸)" },
+    { "col": 2, "row": 1, "hint": "내륙(예시 빈칸)" },
+    { "col": 3, "row": 1, "hint": "동해(예시 빈칸)" },
+    { "col": 0, "row": 2, "hint": "서남(예시 빈칸)" },
+    { "col": 1, "row": 2, "hint": "중남(예시 빈칸)" },
+    { "col": 1, "row": 3, "hint": "남서(예시 빈칸)" },
+    { "col": 2, "row": 3, "hint": "남해(예시 빈칸)" },
+    { "col": 3, "row": 3, "hint": "동남(예시 빈칸)" }
+  ]
+}
